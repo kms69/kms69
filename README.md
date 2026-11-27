@@ -10,6 +10,11 @@
   </a>
 </p>
 
+<!-- Current Status Badge -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Actively_Seeking_Opportunities-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="Current Status">
+</p>
+
 <h3 align="center">🛠️ Tech Stack</h3>
 
 <p align="center">
@@ -83,3 +88,8 @@ Full-stack developer with experience building web applications using both PHP an
 - Backend development opportunities
 - Full-stack challenges
 - Open source contributions
+
+### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kms69&show_icons=true&theme=radical" alt="Kaveh's GitHub Stats">
+</p>
