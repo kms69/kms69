@@ -1,12 +1,12 @@
 <h1 align="center">Hello! I'm Kaveh Mohammadi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="38px"></h1> 
-<h3 align="center">Full-Stack Developer | PHP | Python | Symfony | Laravel | Django</h3>
+<h3 align="center">Full-Stack Developer | PHP | Python | Laravel | Django | macOS Native</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kaveh-mohammadi-2450b7216/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:kavehmohammadi1369@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p>
 
@@ -19,77 +19,41 @@
 
 <p align="center">
   <!-- PHP -->
-  <a href="https://www.php.net/">
-    <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
-  </a>
-  <!-- Symfony -->
-  <a href="https://symfony.com/">
-    <img src="https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=Symfony&logoColor=white" alt="Symfony">
-  </a>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
   <!-- Laravel -->
-  <a href="https://laravel.com/">
-    <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
-  </a>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
+  <!-- Symfony -->
+  <img src="https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=Symfony&logoColor=white" alt="Symfony">
   <!-- Python -->
-  <a href="https://www.python.org/">
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  </a>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <!-- Django -->
-  <a href="https://www.djangoproject.com/">
-    <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django">
-  </a>
-  <!-- MySQL -->
-  <a href="https://www.mysql.com/">
-    <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-  </a>
-  <!-- PostgreSQL -->
-  <a href="https://www.postgresql.org/">
-    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  </a>
-  <!-- JavaScript -->
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  </a>
-  <!-- HTML5 -->
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  </a>
-  <!-- CSS3 -->
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  </a>
-  <!-- Git -->
-  <a href="https://git-scm.com/">
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  </a>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django">
   <!-- Docker -->
-  <a href="https://www.docker.com/">
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  </a>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <!-- MySQL -->
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <!-- Swift -->
+  <img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white" alt="Swift">
+  <!-- macOS -->
+  <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS">
 </p>
 
-### 🚀 Current Focus
+### 🚀 Highlighted Project: Downix
+I am the creator of **[Downix](https://github.com/kms69/Downix)**, an open-source, multi-threaded native macOS download manager. Built from the ground up using **Swift** and **Objective-C**, it features advanced file segmentation, native UI, and YouTube integration.
 
-- **Backend Engineering:** Building scalable, maintainable applications with PHP, Symfony, and Laravel.
-- **System Architecture:** Exploring distributed systems, microservices, API design, and software architecture.
-- **Performance & Infrastructure:** Optimizing databases, improving application performance, and working with Docker-based deployments.
-- **Python Ecosystem:** Deepening my knowledge of Python and Django for backend development and automation.
-- **Independent Projects:** Designing, building, and maintaining software products from concept to deployment.
+### 💼 Current Focus & Experience
+- **Backend & E-commerce:** Designing and managing scalable, Dockerized infrastructure for an active e-commerce platform using Laravel and Nuxt 3.
+- **System Architecture:** Exploring distributed systems, API design, and performance optimization.
+- **Research & Study:** Exploring graduate-level mathematics (topology and smooth manifolds) and ROS 2 robotics motion planning.
+- **Professional Goal:** Actively seeking software engineering roles, including opportunities with Japanese technology companies.
 
-### 💼 Professional Experience
-Full-stack developer with experience building web applications using both PHP and Python stacks. Passionate about creating efficient, scalable backend systems while also paying attention to user experience.
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kms69&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Kaveh's GitHub Stats" height="195">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kms69&layout=compact&theme=radical" alt="Top Languages" height="195">
+</p>
 
 ### 📫 Let's Connect
 - Email: [kavehmohammadi1369@gmail.com](mailto:kavehmohammadi1369@gmail.com)
 - LinkedIn: [Kaveh Mohammadi](https://www.linkedin.com/in/kaveh-mohammadi-2450b7216/)
-
-### 🔭 Open to
-- Collaborating on interesting projects
-- Backend development opportunities
-- Full-stack challenges
-- Open source contributions
-
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kms69&show_icons=true&theme=radical" alt="Kaveh's GitHub Stats">
-</p>
