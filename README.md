@@ -45,13 +45,16 @@ I am the creator of **[Downix](https://github.com/kms69/Downix)**, an open-sourc
 - **Backend & E-commerce:** Designing and managing scalable, Dockerized infrastructure for an active e-commerce platform using Laravel and Nuxt 3.
 - **System Architecture:** Exploring distributed systems, API design, and performance optimization.
 - **Research & Study:** Exploring graduate-level mathematics (topology and smooth manifolds) and ROS 2 robotics motion planning.
-- **Professional Goal:** Actively seeking software engineering roles, including opportunities with Japanese technology companies.
+- **Professional Goal:** Actively seeking software engineering and full-stack development roles.
 
-### 📊 GitHub Stats
+### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kms69&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Kaveh's GitHub Stats" height="195">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kms69&layout=compact&theme=radical" alt="Top Languages" height="195">
+  <img src="https://github-readme-stats.vercel.app/api?username=kms69&show_icons=true&include_all_commits=true&count_private=true&title_color=a855f7&text_color=7e22ce&icon_color=a855f7&bg_color=ffffff&border_color=e9d5ff" alt="Kaveh's GitHub Stats" height="195">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kms69&layout=compact&title_color=a855f7&text_color=7e22ce&bg_color=ffffff&border_color=e9d5ff" alt="Top Languages" height="195">
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=kms69&theme=default&fire=f472b6&ring=c084fc&currStreakNum=9333ea&sideNums=c084fc&sideLabels=a855f7&currStreakLabel=a855f7&dates=6b7280&border=e9d5ff&bg=ffffff" alt="GitHub Streak" height="195">
 </p>
 
 ### 📫 Let's Connect
