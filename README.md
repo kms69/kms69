@@ -15,6 +15,10 @@
   <img src="https://img.shields.io/badge/Status-Actively_Seeking_Opportunities-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="Current Status">
 </p>
 
+<p align="center">
+  <b>Full-Stack Developer with over 6 years of experience building scalable PHP applications and managing Dockerized infrastructure. I also create native macOS software to solve complex, system-level engineering challenges.</b>
+</p>
+
 <h3 align="center">🛠️ Tech Stack</h3>
 
 <p align="center">
@@ -39,7 +43,7 @@
 </p>
 
 ### 🚀 Highlighted Project: Downix
-I am the creator of **[Downix](https://github.com/kms69/Downix)**, an open-source, multi-threaded native macOS download manager. Built from the ground up using **Swift** and **Objective-C**, it features advanced file segmentation, native UI, and YouTube integration.
+I am the creator of **[Downix](https://github.com/kms69/Downix)**, an open-source, multi-threaded native macOS download manager. Built from the ground up using **Swift** and **Objective-C**, it tackles system-level engineering challenges through advanced multi-threaded file segmentation, native UI, and YouTube integration.
 
 ### 💼 Current Focus & Experience
 - **Backend & E-commerce:** Designing and managing scalable, Dockerized infrastructure for an active e-commerce platform using Laravel and Nuxt 3.
@@ -49,13 +53,14 @@ I am the creator of **[Downix](https://github.com/kms69/Downix)**, an open-sourc
 
 ### 📈 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kms69&show_icons=true&include_all_commits=true&count_private=true&title_color=a855f7&text_color=7e22ce&icon_color=a855f7&bg_color=ffffff&border_color=e9d5ff" alt="Kaveh's GitHub Stats" height="195">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kms69&layout=compact&title_color=a855f7&text_color=7e22ce&bg_color=ffffff&border_color=e9d5ff" alt="Top Languages" height="195">
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=kms69&theme=default&fire=f472b6&ring=c084fc&currStreakNum=9333ea&sideNums=c084fc&sideLabels=a855f7&currStreakLabel=a855f7&dates=6b7280&border=e9d5ff&bg=ffffff" alt="GitHub Streak" height="195">
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kms69&show_icons=true&include_all_commits=true&count_private=true&title_color=a855f7&text_color=7e22ce&icon_color=a855f7&bg_color=ffffff&border_color=e9d5ff" alt="Kaveh's GitHub Stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kms69&layout=compact&title_color=a855f7&text_color=7e22ce&bg_color=ffffff&border_color=e9d5ff" alt="Top Languages">
+</div>
+<br>
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=kms69&theme=default&fire=f472b6&ring=c084fc&currStreakNum=9333ea&sideNums=c084fc&sideLabels=a855f7&currStreakLabel=a855f7&dates=6b7280&border=e9d5ff&bg=ffffff" alt="GitHub Streak">
+</div>
 
 ### 📫 Let's Connect
 - Email: [kavehmohammadi1369@gmail.com](mailto:kavehmohammadi1369@gmail.com)
